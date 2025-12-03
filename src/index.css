@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #0f172a;
+  --parchment: #0b1221;
+}
+
+body {
+  background: radial-gradient(circle at 10% 20%, rgba(251, 191, 36, 0.05), transparent 25%),
+    radial-gradient(circle at 90% 10%, rgba(52, 211, 153, 0.05), transparent 28%),
+    var(--parchment);
+  color: #e2e8f0;
+  font-family: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: 'Playfair Display', 'Times New Roman', serif;
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background: rgba(251, 191, 36, 0.3);
+  color: #0b1221;
+}
+
+.form-input {
+  @apply w-full rounded-xl border border-white/10 bg-slate-900/60 px-3 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-200/40;
+}
+
+.pill {
+  @apply rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-100 transition hover:border-amber-200 hover:text-amber-50;
+}

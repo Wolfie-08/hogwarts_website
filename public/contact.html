@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Hogwarts Summer School of Research</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        background: radial-gradient(circle at 12% 20%, rgba(251, 191, 36, 0.08), transparent 30%),
+          radial-gradient(circle at 80% 10%, rgba(56, 189, 248, 0.08), transparent 30%),
+          #0b1221;
+        color: #e2e8f0;
+        font-family: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      .font-display {
+        font-family: 'Playfair Display', 'Times New Roman', serif;
+        letter-spacing: -0.01em;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen">
+    <header class="sticky top-0 z-20 border-b border-white/10 bg-slate-950/80 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <a href="/" class="text-lg font-semibold text-white">Hogwarts Summer School</a>
+        <nav class="flex gap-4 text-sm text-slate-200">
+          <a href="/" class="hover:text-amber-200">Home</a>
+          <a href="/program.html" class="hover:text-amber-200">Program</a>
+          <a href="/partners.html" class="hover:text-amber-200">Partners</a>
+          <a href="/team.html" class="hover:text-amber-200">Team</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-6 py-12 space-y-10">
+      <section class="space-y-3">
+        <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Contact & socials</p>
+        <h1 class="font-display text-4xl text-white">Get in touch</h1>
+        <p class="max-w-3xl text-slate-200">
+          Reach the organizing team for sponsorship, student inquiries, media questions, or mentorship offers.
+          We will respond via official New Uzbekistan University channels.
+        </p>
+        <div class="flex flex-wrap gap-2 text-sm text-slate-200">
+          <span class="rounded-full bg-white/10 px-3 py-1">Phone: +998 (school) - +998 (university)</span>
+          <span class="rounded-full bg-white/10 px-3 py-1">Email: hogwarts@nuu.uz - admissions@nuu.uz</span>
+        </div>
+      </section>
+
+      <section class="grid gap-6 lg:grid-cols-3">
+        <div class="rounded-2xl border border-white/10 bg-gradient-to-br from-slate-900 to-slate-800 p-6 lg:col-span-1">
+          <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Note</p>
+          <p class="mt-2 text-slate-200">
+            For partner onboarding, we will share agreements and payment details through NewUU's official accounts.
+            Students receive follow-up via Telegram and email.
+          </p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <a class="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-100 hover:border-amber-200 hover:text-amber-50" href="#">
+              Telegram
+            </a>
+            <a class="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-100 hover:border-amber-200 hover:text-amber-50" href="#">
+              YouTube
+            </a>
+            <a class="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-100 hover:border-amber-200 hover:text-amber-50" href="#">
+              Instagram
+            </a>
+            <a class="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-100 hover:border-amber-200 hover:text-amber-50" href="#">
+              Website
+            </a>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-6 shadow-lg shadow-amber-500/10 lg:col-span-2">
+          <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Contact form</p>
+          <div class="mt-4 grid gap-4 sm:grid-cols-2">
+            <input class="w-full rounded-xl border border-white/10 bg-slate-900/60 px-3 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-200/40" placeholder="Name" />
+            <input class="w-full rounded-xl border border-white/10 bg-slate-900/60 px-3 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-200/40" placeholder="Email" type="email" />
+            <input class="w-full rounded-xl border border-white/10 bg-slate-900/60 px-3 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-200/40" placeholder="Organization" />
+            <select class="w-full rounded-xl border border-white/10 bg-slate-900/60 px-3 py-3 text-sm text-slate-100 focus:border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-200/40">
+              <option>Message type</option>
+              <option>Student</option>
+              <option>Parent</option>
+              <option>Company</option>
+              <option>Media</option>
+            </select>
+            <textarea class="w-full rounded-xl border border-white/10 bg-slate-900/60 px-3 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-200/40 sm:col-span-2" placeholder="Message"></textarea>
+            <label class="flex items-center gap-2 text-sm text-slate-200 sm:col-span-2">
+              <input type="checkbox" class="h-4 w-4 rounded border-white/30 bg-transparent" /> I agree to be contacted.
+            </label>
+            <button class="sm:col-span-2 rounded-full bg-amber-400 px-5 py-3 text-sm font-semibold text-slate-900 shadow-lg shadow-amber-500/30 transition hover:-translate-y-0.5 hover:bg-amber-300">
+              Send message
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

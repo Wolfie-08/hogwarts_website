@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Academic Program | Hogwarts Research</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --page-bg: #050b16;
+        --card: rgba(255, 255, 255, 0.04);
+        --card-strong: rgba(255, 255, 255, 0.08);
+        --line: rgba(255, 255, 255, 0.14);
+        --amber: #fbbf24;
+        --mint: #34d399;
+      }
+
+      body {
+        background: radial-gradient(circle at 8% 12%, rgba(251, 191, 36, 0.06), transparent 35%),
+          radial-gradient(circle at 85% 10%, rgba(52, 211, 153, 0.08), transparent 30%),
+          radial-gradient(circle at 70% 75%, rgba(14, 165, 233, 0.08), transparent 32%),
+          var(--page-bg);
+        color: #e5edff;
+        font-family: 'Space Grotesk', 'Sora', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+
+      .font-display {
+        font-family: 'Playfair Display', 'Times New Roman', serif;
+        letter-spacing: -0.015em;
+      }
+
+      .constellation {
+        background-image: radial-gradient(1px 1px at 20px 20px, rgba(255, 255, 255, 0.15), transparent),
+          radial-gradient(1px 1px at 80px 120px, rgba(255, 255, 255, 0.15), transparent),
+          radial-gradient(1px 1px at 140px 40px, rgba(255, 255, 255, 0.1), transparent),
+          radial-gradient(120px 120px at 60% 10%, rgba(255, 255, 255, 0.03), transparent),
+          radial-gradient(120px 120px at 20% 80%, rgba(255, 255, 255, 0.03), transparent);
+        background-size: 200px 200px, 220px 220px, 260px 260px, 100% 100%, 100% 100%;
+      }
+
+      .glass {
+        background: linear-gradient(140deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+      }
+
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen text-slate-50">
+    <div class="absolute inset-0 pointer-events-none constellation opacity-70"></div>
+
+    <header class="sticky top-0 z-20 border-b border-white/10 bg-slate-950/80 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <a href="/" class="flex items-center gap-3 text-white">
+          <span class="h-10 w-10 rounded-full bg-gradient-to-br from-amber-400 via-amber-200 to-emerald-300 shadow-lg shadow-amber-500/30"></span>
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-amber-200">Hogwarts</p>
+            <p class="text-sm font-semibold">Summer School of Research</p>
+          </div>
+        </a>
+        <nav class="hidden items-center gap-4 text-sm text-slate-200 md:flex">
+          <a href="/" class="hover:text-amber-200">Home</a>
+          <a href="/program.html" class="text-amber-200 font-semibold">Online Program</a>
+          <a href="/partners.html" class="hover:text-amber-200">Partners</a>
+          <a href="/team.html" class="hover:text-amber-200">Team</a>
+          <a href="/contact.html" class="hover:text-amber-200">Contact</a>
+        </nav>
+        <a
+          href="/contact.html#apply"
+          class="rounded-full bg-amber-400 px-4 py-2 text-sm font-semibold text-slate-950 shadow-lg shadow-amber-500/30 transition hover:-translate-y-0.5 hover:bg-amber-300"
+        >
+          Apply as Student
+        </a>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl space-y-16 px-6 py-12">
+      <!-- Hero -->
+      <section
+        class="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900/70 to-slate-950 p-8 md:p-12"
+      >
+        <div class="absolute -left-10 -top-12 h-40 w-40 rounded-full bg-amber-400/20 blur-3xl"></div>
+        <div class="absolute -right-10 top-10 h-36 w-36 rounded-full bg-emerald-400/15 blur-3xl"></div>
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div class="space-y-6">
+            <p class="inline-flex items-center gap-2 rounded-full border border-amber-200/40 bg-white/5 px-3 py-1 text-[11px] uppercase tracking-[0.2em] text-amber-100">
+              Online Academic Program
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-300 shadow-[0_0_0_6px_rgba(52,211,153,0.18)]"></span>
+            </p>
+            <h1 class="font-display text-4xl leading-tight text-white sm:text-5xl">12 Weeks of Online Research SPRINTs</h1>
+            <p class="max-w-2xl text-lg text-slate-200">
+              From early June to mid-July, students work in mentor-led teams to turn ideas into real research projects - fully online, fully Hogwarts.
+            </p>
+            <div class="grid gap-3 sm:grid-cols-3">
+              <div class="glass rounded-2xl p-3 text-sm text-slate-200">
+                <p class="text-base font-semibold text-white">6 + 1</p>
+                <p class="text-xs text-slate-300">6 students + 1 mentor per team</p>
+              </div>
+              <div class="glass rounded-2xl p-3 text-sm text-slate-200">
+                <p class="text-base font-semibold text-white">Weekly rhythm</p>
+                <p class="text-xs text-slate-300">Online sessions & sprints</p>
+              </div>
+              <div class="glass rounded-2xl p-3 text-sm text-slate-200">
+                <p class="text-base font-semibold text-white">Real problems</p>
+                <p class="text-xs text-slate-300">AI, ecology, education, institutions</p>
+              </div>
+            </div>
+            <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-100">
+              Ends with a Renaissance Camp week in August
+            </div>
+            <div class="flex flex-wrap gap-4">
+              <a
+                href="#tracks"
+                class="rounded-full bg-gradient-to-r from-amber-300 via-amber-400 to-emerald-300 px-6 py-3 text-sm font-semibold text-slate-950 shadow-xl shadow-amber-500/30 transition hover:-translate-y-0.5"
+              >
+                Explore Project Tracks
+              </a>
+              <a
+                href="/contact.html#apply"
+                class="rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-amber-200 hover:text-amber-100"
+              >
+                Apply as Student
+              </a>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="absolute -left-6 -top-6 h-24 w-24 rounded-full bg-amber-300/20 blur-3xl"></div>
+            <div class="absolute -right-4 bottom-6 h-24 w-24 rounded-full bg-emerald-300/20 blur-3xl"></div>
+            <div class="glass relative overflow-hidden rounded-3xl border border-white/10">
+              <div
+                class="h-72 bg-cover bg-center"
+                style="
+                  background-image: linear-gradient(180deg, rgba(9, 12, 22, 0.35), rgba(9, 12, 22, 0.8)),
+                    url('https://images.unsplash.com/photo-1587614203976-365c74645e83?auto=format&fit=crop&w=1400&q=80');
+                "
+              ></div>
+              <div class="absolute inset-0 constellation opacity-50 mix-blend-screen"></div>
+              <div class="absolute left-6 top-6 rounded-full bg-emerald-300/20 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-50">
+                Zoom cohort
+              </div>
+              <div class="absolute bottom-6 left-6 right-6 rounded-2xl border border-white/15 bg-slate-900/70 p-4 text-sm text-slate-200 shadow-lg shadow-black/40 backdrop-blur">
+                <p class="text-xs uppercase tracking-[0.2em] text-amber-200">Snapshot</p>
+                <p class="mt-1 text-slate-100">Weekly mentor-led rooms, breakout tasks, and collaborative whiteboards for every sprint.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Timeline & Structure -->
+      <section class="space-y-6" id="timeline">
+        <div class="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-amber-200">Program timeline & structure</p>
+            <h2 class="font-display text-3xl text-white sm:text-4xl">A three-stage arc from winter to camp</h2>
+          </div>
+          <span class="rounded-full border border-amber-200/40 bg-white/5 px-3 py-1 text-[12px] uppercase tracking-[0.2em] text-amber-100">12-week online core</span>
+        </div>
+        <div class="relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6">
+          <div class="absolute left-10 right-10 top-16 hidden h-px bg-white/10 md:block"></div>
+          <div class="grid gap-4 md:grid-cols-3">
+            <div class="relative rounded-2xl border border-white/10 bg-white/5 p-5">
+              <div class="mb-3 flex items-center gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-amber-300/40 to-amber-200/10 text-base font-semibold text-amber-100 shadow-inner shadow-amber-500/20">
+                  01
+                </div>
+                <p class="text-sm uppercase tracking-[0.2em] text-amber-100">Winter: Preparation</p>
+              </div>
+              <p class="text-sm text-slate-200">
+                Mentors are selected, projects are designed, and admissions materials are prepared so every student joins a ready-made research team and agenda.
+              </p>
+            </div>
+            <div class="relative rounded-2xl border border-white/10 bg-gradient-to-b from-amber-200/10 via-white/5 to-white/5 p-5 shadow-lg shadow-amber-500/10">
+              <div class="mb-3 flex items-center gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-emerald-300/40 to-emerald-200/10 text-base font-semibold text-emerald-100 shadow-inner shadow-emerald-500/20">
+                  02
+                </div>
+                <p class="text-sm uppercase tracking-[0.2em] text-emerald-100">Early Jun - mid Jul</p>
+              </div>
+              <p class="text-sm text-slate-200">
+                The core academic part runs online for ~12 weeks. Students meet weekly with their mentor, work in six-person teams, and move through structured sprints toward a final project.
+              </p>
+            </div>
+            <div class="relative rounded-2xl border border-white/10 bg-white/5 p-5">
+              <div class="mb-3 flex items-center gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-sky-300/40 to-indigo-200/10 text-base font-semibold text-sky-100 shadow-inner shadow-sky-500/20">
+                  03
+                </div>
+                <p class="text-sm uppercase tracking-[0.2em] text-sky-100">August: Camp</p>
+              </div>
+              <p class="text-sm text-slate-200">
+                Online work culminates in an in-person week at Renaissance Camp, where teams polish results and pitch in front of mentors, partners, and guests.
+              </p>
+            </div>
+          </div>
+          <p class="mt-5 text-xs text-slate-300">
+            Each mentor may guide one or two teams, so the number of projects scales with total student enrollment and sponsorship support.
+          </p>
+        </div>
+      </section>
+
+      <!-- Project Tracks -->
+      <section class="space-y-6" id="tracks">
+        <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-amber-200">Project tracks</p>
+            <h2 class="font-display text-3xl text-white sm:text-4xl">Four magical disciplines to explore</h2>
+          </div>
+          <span class="rounded-full bg-white/10 px-3 py-1 text-xs text-slate-200">Hover to see the glow</span>
+        </div>
+        <div class="grid gap-4 md:grid-cols-2">
+          <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg shadow-black/30 transition hover:-translate-y-1 hover:border-amber-200/60 hover:shadow-amber-500/20">
+            <div class="absolute inset-0 bg-gradient-to-br from-amber-200/10 via-transparent to-emerald-200/10 opacity-0 transition group-hover:opacity-100"></div>
+            <div class="relative flex items-center justify-between">
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-amber-100">AI</div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-amber-100">Software & AI Technologies</span>
+            </div>
+            <p class="relative mt-3 text-sm text-slate-200">
+              Data, algorithms, and human-AI interaction. Teams explore real applications of AI and software in education, business, and beyond.
+            </p>
+          </div>
+          <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg shadow-black/30 transition hover:-translate-y-1 hover:border-amber-200/60 hover:shadow-emerald-500/20">
+            <div class="absolute inset-0 bg-gradient-to-br from-emerald-200/10 via-transparent to-sky-200/10 opacity-0 transition group-hover:opacity-100"></div>
+            <div class="relative flex items-center justify-between">
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-emerald-100">ECO</div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-emerald-100">Ecology: Water, Air, Food & Energy</span>
+            </div>
+            <p class="relative mt-3 text-sm text-slate-200">
+              From water analysis to sustainable energy solutions - projects focus on the systems that keep our world alive.
+            </p>
+          </div>
+          <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg shadow-black/30 transition hover:-translate-y-1 hover:border-amber-200/60 hover:shadow-sky-500/20">
+            <div class="absolute inset-0 bg-gradient-to-br from-sky-200/10 via-transparent to-amber-200/10 opacity-0 transition group-hover:opacity-100"></div>
+            <div class="relative flex items-center justify-between">
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-sky-100">EDU</div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-sky-100">Education & Assessment</span>
+            </div>
+            <p class="relative mt-3 text-sm text-slate-200">
+              Pedagogy, accreditation, certification, and learning quality. Teams design tools and research better ways to teach and evaluate.
+            </p>
+          </div>
+          <div class="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg shadow-black/30 transition hover:-translate-y-1 hover:border-amber-200/60 hover:shadow-amber-500/20">
+            <div class="absolute inset-0 bg-gradient-to-br from-amber-200/15 via-transparent to-emerald-200/10 opacity-0 transition group-hover:opacity-100"></div>
+            <div class="relative flex items-center justify-between">
+              <div class="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-amber-100">INST</div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-amber-100">Strong & Sustainable Institutions</span>
+            </div>
+            <p class="relative mt-3 text-sm text-slate-200">
+              Governance, policy, and institutions that support social and economic development.
+            </p>
+          </div>
+        </div>
+        <p class="text-xs text-slate-300">
+          Exact topics depend on mentor availability, student interests, and sponsorship - every cohort's portfolio looks a bit different, just like Hogwarts houses.
+        </p>
+      </section>
+
+      <!-- Winter Preparation -->
+      <section class="space-y-6">
+        <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-amber-200">Winter preparation phase</p>
+            <h2 class="font-display text-3xl text-white sm:text-4xl">Teams are ready before day one</h2>
+          </div>
+          <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-200">Nov-Feb</span>
+        </div>
+        <div class="grid gap-8 lg:grid-cols-[2fr,1fr] lg:items-start">
+          <div class="grid gap-4 md:grid-cols-3">
+            <div class="glass rounded-2xl p-5">
+              <div class="flex items-center gap-2 text-amber-200">
+                <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-amber-100">M1</div>
+                <p class="text-sm uppercase tracking-[0.2em]">Mentor Selection</p>
+              </div>
+              <ul class="mt-3 space-y-2 text-sm text-slate-200">
+                <li>Open call via application form</li>
+                <li>CV &amp; background review</li>
+                <li>Project proposal check</li>
+                <li>Online interview</li>
+              </ul>
+            </div>
+            <div class="glass rounded-2xl p-5">
+              <div class="flex items-center gap-2 text-emerald-200">
+                <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-emerald-100">M2</div>
+                <p class="text-sm uppercase tracking-[0.2em]">Agenda Construction</p>
+              </div>
+              <ul class="mt-3 space-y-2 text-sm text-slate-200">
+                <li>Shared SPRINT/roadmap template</li>
+                <li>Mentor customizes sessions and milestones</li>
+                <li>Resource kit: readings, data, tools</li>
+              </ul>
+            </div>
+            <div class="glass rounded-2xl p-5">
+              <div class="flex items-center gap-2 text-sky-200">
+                <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-sky-100">M3</div>
+                <p class="text-sm uppercase tracking-[0.2em]">Admissions Prep</p>
+              </div>
+              <ul class="mt-3 space-y-2 text-sm text-slate-200">
+                <li>Development of materials for applicants</li>
+                <li>Clear descriptions of projects and expectations</li>
+                <li>Student briefing decks &amp; FAQ</li>
+              </ul>
+            </div>
+          </div>
+          <div class="glass relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-white/5 via-white/5 to-slate-900/60">
+            <div
+              class="h-64 bg-cover bg-center"
+              style="
+                background-image: linear-gradient(160deg, rgba(5, 12, 23, 0.7), rgba(5, 12, 23, 0.6)),
+                  url('https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80');
+              "
+            ></div>
+            <div class="absolute inset-0 constellation opacity-60"></div>
+            <div class="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/10 bg-slate-900/80 p-4 text-sm text-slate-200 backdrop-blur">
+              <p class="text-xs uppercase tracking-[0.2em] text-amber-200">Collage placeholder</p>
+              <p class="mt-1 text-slate-100">Swap this with the mentor + online team collage from the PDF.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SPRINT flow -->
+      <section class="space-y-6">
+        <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-amber-200">How the online sprints work</p>
+            <h2 class="font-display text-3xl text-white sm:text-4xl">A four-part sprint cycle</h2>
+          </div>
+          <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-200">Agile-inspired</span>
+        </div>
+        <div class="overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6">
+          <div class="flex flex-col gap-4 md:flex-row">
+            <div class="relative flex-1 rounded-2xl bg-slate-900/60 p-5">
+              <div class="mb-3 flex items-center gap-2 text-amber-200">
+                <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-amber-100">S1</div>
+                <p class="text-sm uppercase tracking-[0.2em]">Kickoff Week</p>
+              </div>
+              <p class="text-sm text-slate-200">Teams meet their mentor, choose or refine a topic, and map out the first sprints.</p>
+            </div>
+            <div class="relative flex-1 rounded-2xl bg-slate-900/60 p-5">
+              <div class="mb-3 flex items-center gap-2 text-emerald-200">
+                <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-emerald-100">S2</div>
+                <p class="text-sm uppercase tracking-[0.2em]">Weekly SPRINT Rhythm</p>
+              </div>
+              <ul class="space-y-2 text-sm text-slate-200">
+                <li>Live online session (lecture / workshop)</li>
+                <li>Team work block &amp; task planning</li>
+                <li>Mentor feedback &amp; Q&amp;A</li>
+              </ul>
+            </div>
+            <div class="relative flex-1 rounded-2xl bg-slate-900/60 p-5">
+              <div class="mb-3 flex items-center gap-2 text-sky-200">
+                <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-sky-100">S3</div>
+                <p class="text-sm uppercase tracking-[0.2em]">Mid-Program Checkpoint</p>
+              </div>
+              <p class="text-sm text-slate-200">
+                Reflection session: what's working, what needs to change, and how to sharpen research questions.
+              </p>
+            </div>
+            <div class="relative flex-1 rounded-2xl bg-slate-900/60 p-5">
+              <div class="mb-3 flex items-center gap-2 text-amber-200">
+                <div class="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-xs font-semibold text-amber-100">S4</div>
+                <p class="text-sm uppercase tracking-[0.2em]">From Online to Camp</p>
+              </div>
+              <p class="text-sm text-slate-200">
+                Last weeks focus on analysis, writing, and visuals so that by August each team arrives at camp ready to pitch.
+              </p>
+            </div>
+          </div>
+          <p class="mt-4 text-xs text-slate-300">
+            The 12-week academic part follows an Agile, SPRINT-based methodology. A shared roadmap guides all projects, but mentors can adapt it to the needs of their teams.
+          </p>
+        </div>
+      </section>
+
+      <!-- Sample week -->
+      <section class="space-y-6">
+        <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-amber-200">A sample online week</p>
+            <h2 class="font-display text-3xl text-white sm:text-4xl">The weekly planner</h2>
+          </div>
+          <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-200">Fits around school</span>
+        </div>
+        <div class="grid gap-4 md:grid-cols-3">
+          <div class="glass rounded-2xl p-5">
+            <p class="text-sm uppercase tracking-[0.2em] text-amber-100">Live Session (90-120 min)</p>
+            <p class="mt-2 text-sm text-slate-200">Lecture/workshop + discussion with mentor and peers.</p>
+          </div>
+          <div class="glass rounded-2xl p-5">
+            <p class="text-sm uppercase tracking-[0.2em] text-emerald-100">Team Time (flexible)</p>
+            <p class="mt-2 text-sm text-slate-200">Students meet separately to divide tasks and work on the sprint goals.</p>
+          </div>
+          <div class="glass rounded-2xl p-5">
+            <p class="text-sm uppercase tracking-[0.2em] text-sky-100">Mentor Office Hour</p>
+            <p class="mt-2 text-sm text-slate-200">Optional slot for questions, feedback, and troubleshooting.</p>
+          </div>
+          <div class="glass rounded-2xl p-5 md:col-span-3">
+            <p class="text-sm uppercase tracking-[0.2em] text-amber-100">Independent Work</p>
+            <p class="mt-2 text-sm text-slate-200">Reading, data collection, coding, or writing between meetings.</p>
+          </div>
+        </div>
+        <p class="text-xs text-slate-300">
+          Designed to fit into students' school/university schedule, while still feeling like a serious research commitment.
+        </p>
+      </section>
+
+      <!-- Offline camp -->
+      <section class="space-y-6">
+        <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-amber-200">Offline Renaissance Camp</p>
+            <h2 class="font-display text-3xl text-white sm:text-4xl">One magic-packed week in August</h2>
+          </div>
+          <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-200">Bo'stonliq district, Tashkent region</span>
+        </div>
+        <div class="grid gap-6 lg:grid-cols-[1.2fr,1fr]">
+          <div class="space-y-4 rounded-3xl border border-white/10 bg-white/5 p-6 shadow-lg shadow-black/30">
+            <p class="text-sm text-slate-200">
+              After the online sprints, teams gather for an in-person week: morning learning, daytime quests and prototyping, and late-night campfire magic.
+            </p>
+            <div class="grid gap-3 sm:grid-cols-2">
+              <div class="glass rounded-2xl p-4 text-sm text-slate-200">
+                <p class="text-xs uppercase tracking-[0.2em] text-amber-100">Learning</p>
+                <p class="mt-1">Lectures, energy breaks, guest mentors, and hands-on prep for project pitches.</p>
+              </div>
+              <div class="glass rounded-2xl p-4 text-sm text-slate-200">
+                <p class="text-xs uppercase tracking-[0.2em] text-emerald-100">Creation</p>
+                <p class="mt-1">Water Squad, DIY builds, color day, simulation games, and pitch stand prep.</p>
+              </div>
+              <div class="glass rounded-2xl p-4 text-sm text-slate-200">
+                <p class="text-xs uppercase tracking-[0.2em] text-sky-100">Adventure</p>
+                <p class="mt-1">Hiking to the mountain ridge, quests, dance prep, and lantern blowing.</p>
+              </div>
+              <div class="glass rounded-2xl p-4 text-sm text-slate-200">
+                <p class="text-xs uppercase tracking-[0.2em] text-amber-100">Celebration</p>
+                <p class="mt-1">Project pitch stands, dance performance, and closing ceremony with mentors and partners.</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-slate-900/60 p-5">
+            <p class="text-sm uppercase tracking-[0.2em] text-amber-100">Day-by-day highlights</p>
+            <div class="mt-3 overflow-x-auto">
+              <table class="min-w-[640px] w-full text-xs text-slate-200">
+                <thead>
+                  <tr class="text-slate-100">
+                    <th class="px-3 py-2 text-left">Block</th>
+                    <th class="px-3 py-2 text-left">Day 1</th>
+                    <th class="px-3 py-2 text-left">Day 2</th>
+                    <th class="px-3 py-2 text-left">Day 3</th>
+                    <th class="px-3 py-2 text-left">Day 4</th>
+                    <th class="px-3 py-2 text-left">Day 5</th>
+                    <th class="px-3 py-2 text-left">Day 6</th>
+                    <th class="px-3 py-2 text-left">Day 7</th>
+                    <th class="px-3 py-2 text-left">Day 8</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="border-t border-white/10">
+                    <td class="px-3 py-3 font-semibold text-white">Morning</td>
+                    <td class="px-3 py-3">Bus to camp</td>
+                    <td class="px-3 py-3">Lectures</td>
+                    <td class="px-3 py-3">Lectures</td>
+                    <td class="px-3 py-3">Lectures</td>
+                    <td class="px-3 py-3">Lectures</td>
+                    <td class="px-3 py-3">Hiking to mountain</td>
+                    <td class="px-3 py-3">Pitch sessions</td>
+                    <td class="px-3 py-3">Bus to university</td>
+                  </tr>
+                  <tr class="border-t border-white/10 bg-white/5">
+                    <td class="px-3 py-3 font-semibold text-white">Midday</td>
+                    <td class="px-3 py-3">Quest "Campus Tour"</td>
+                    <td class="px-3 py-3">Hogwarts Got Talent</td>
+                    <td class="px-3 py-3">Color Day</td>
+                    <td class="px-3 py-3">Water Squad</td>
+                    <td class="px-3 py-3">DIY builds</td>
+                    <td class="px-3 py-3">Pitch prep</td>
+                    <td class="px-3 py-3">Dance performance</td>
+                    <td class="px-3 py-3">Departure prep</td>
+                  </tr>
+                  <tr class="border-t border-white/10">
+                    <td class="px-3 py-3 font-semibold text-white">Evening</td>
+                    <td class="px-3 py-3">Team building games</td>
+                    <td class="px-3 py-3">Hide and seek</td>
+                    <td class="px-3 py-3">Tempo Titans concert</td>
+                    <td class="px-3 py-3">Survival quest</td>
+                    <td class="px-3 py-3">Dance prep</td>
+                    <td class="px-3 py-3">Sing around fire</td>
+                    <td class="px-3 py-3">Letter writing</td>
+                    <td class="px-3 py-3">-</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mt-3 text-[11px] text-slate-300">
+              Full daily schedule includes energy breaks, snacks, and optional late-night games (Mafia, Secret Friend). Dates and exact sessions may shift as mentors confirm.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Real screens -->
+      <section class="space-y-6">
+        <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-amber-200">Real screens, real teams</p>
+            <h2 class="font-display text-3xl text-white sm:text-4xl">Cohorts in action</h2>
+          </div>
+          <span class="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-200">Swipe the gallery</span>
+        </div>
+        <div class="no-scrollbar flex gap-4 overflow-x-auto pb-2">
+          <div
+            class="group relative min-w-[280px] flex-1 overflow-hidden rounded-3xl border border-white/10 bg-cover bg-center shadow-2xl shadow-black/40"
+            style="
+              background-image: linear-gradient(180deg, rgba(5, 10, 18, 0.35), rgba(5, 10, 18, 0.85)),
+                url('https://images.unsplash.com/photo-1587613864521-9efeb6c7b1a3?auto=format&fit=crop&w=1200&q=80');
+            "
+          >
+            <div class="absolute inset-0 constellation opacity-60"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 text-sm text-slate-100 bg-gradient-to-t from-black/70 via-black/30 to-transparent">
+              <p class="font-semibold text-white">"AI in Education"</p>
+              <p class="text-xs text-slate-200">Mentor session with Zukhra and Fakhriddin (2024)</p>
+            </div>
+          </div>
+          <div
+            class="group relative min-w-[280px] flex-1 overflow-hidden rounded-3xl border border-white/10 bg-cover bg-center shadow-2xl shadow-black/40"
+            style="
+              background-image: linear-gradient(180deg, rgba(5, 10, 18, 0.35), rgba(5, 10, 18, 0.85)),
+                url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80');
+            "
+          >
+            <div class="absolute inset-0 constellation opacity-60"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 text-sm text-slate-100 bg-gradient-to-t from-black/70 via-black/30 to-transparent">
+              <p class="font-semibold text-white">"Water Analysis"</p>
+              <p class="text-xs text-slate-200">Online lab planning with Nargis and Farangiz (2024)</p>
+            </div>
+          </div>
+          <div
+            class="group relative min-w-[280px] flex-1 overflow-hidden rounded-3xl border border-white/10 bg-cover bg-center shadow-2xl shadow-black/40"
+            style="
+              background-image: linear-gradient(180deg, rgba(5, 10, 18, 0.35), rgba(5, 10, 18, 0.85)),
+                url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80');
+            "
+          >
+            <div class="absolute inset-0 constellation opacity-60"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 text-sm text-slate-100 bg-gradient-to-t from-black/70 via-black/30 to-transparent">
+              <p class="font-semibold text-white">"Assessment in Education"</p>
+              <p class="text-xs text-slate-200">Rubric design workshop with Nigora and Javokhir (2024)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-r from-amber-400 via-amber-300 to-emerald-300 p-8 text-slate-950 shadow-amber-500/20 shadow-lg">
+        <div class="grid gap-6 md:grid-cols-[2fr,1fr] md:items-center">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-slate-900">Final call</p>
+            <h3 class="mt-2 font-display text-3xl leading-tight">Ready to join the next online cohort of Hogwarts researchers?</h3>
+          </div>
+          <div class="flex flex-wrap gap-3 md:justify-end">
+            <a
+              href="/contact.html#apply"
+              class="rounded-full bg-slate-950 px-5 py-3 text-sm font-semibold text-amber-200 shadow-lg shadow-black/20 transition hover:-translate-y-0.5"
+            >
+              Apply as Student
+            </a>
+            <a
+              href="/contact.html"
+              class="rounded-full border border-slate-900/40 bg-white/60 px-5 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-amber-500/20 transition hover:-translate-y-0.5"
+            >
+              Talk to the Academic Team
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
